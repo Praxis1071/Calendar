@@ -1,3 +1,3 @@
-# Assets
+# Varlıklar
 
-The calendar retains the original YoungLion logo and brand artwork. The SVG folder holds the icons referenced by the application.
+Takvim, özgün YoungLion logosunu ve marka görsellerini korur. SVG klasörü, uygulamanın başvurduğu simgeleri içerir.
